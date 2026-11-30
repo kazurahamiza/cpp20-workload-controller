@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/my kiro app/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

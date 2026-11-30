@@ -1,0 +1,11 @@
+C:/my kiro app/build/CMakeFiles/engine.dir
+C:/my kiro app/build/CMakeFiles/test_engine.dir
+C:/my kiro app/build/CMakeFiles/test_breaker.dir
+C:/my kiro app/build/CMakeFiles/bench_engine.dir
+C:/my kiro app/build/CMakeFiles/test_engine_ubsan.dir
+C:/my kiro app/build/CMakeFiles/test_breaker_ubsan.dir
+C:/my kiro app/build/CMakeFiles/test_engine_asan.dir
+C:/my kiro app/build/CMakeFiles/test_breaker_asan.dir
+C:/my kiro app/build/CMakeFiles/test.dir
+C:/my kiro app/build/CMakeFiles/edit_cache.dir
+C:/my kiro app/build/CMakeFiles/rebuild_cache.dir

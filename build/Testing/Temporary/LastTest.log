@@ -1,0 +1,144 @@
+Start testing: Dec 01 03:05 Malay Peninsula Standard Time
+----------------------------------------------------------
+1/6 Testing: unit
+1/6 Test: unit
+Command: "C:/my kiro app/build/test_engine.exe"
+Directory: C:/my kiro app/build
+"unit" start time: Dec 01 03:05 Malay Peninsula Standard Time
+Output:
+----------------------------------------------------------
+PASS submit_and_result
+PASS many_jobs
+PASS exception_in_job_does_not_crash
+PASS stats_inflight_zero_after_drain
+PASS submit_after_shutdown_throws
+PASS wait_all_empty_engine
+
+6 passed, 0 failed
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"unit" end time: Dec 01 03:05 Malay Peninsula Standard Time
+"unit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/6 Testing: stress
+2/6 Test: stress
+Command: "C:/my kiro app/build/test_breaker.exe"
+Directory: C:/my kiro app/build
+"stress" start time: Dec 01 03:05 Malay Peninsula Standard Time
+Output:
+----------------------------------------------------------
+PASS burst_10k_jobs
+PASS concurrent_submit_storm
+PASS exception_flood
+PASS allocation_churn_stress
+PASS shutdown_during_burst
+PASS random_job_durations
+PASS submit_from_inside_job
+
+7 passed, 0 failed
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"stress" end time: Dec 01 03:05 Malay Peninsula Standard Time
+"stress" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: unit_ubsan
+3/6 Test: unit_ubsan
+Command: "C:/my kiro app/build/test_engine_ubsan.exe"
+Directory: C:/my kiro app/build
+"unit_ubsan" start time: Dec 01 03:05 Malay Peninsula Standard Time
+Output:
+----------------------------------------------------------
+PASS submit_and_result
+PASS many_jobs
+PASS exception_in_job_does_not_crash
+PASS stats_inflight_zero_after_drain
+PASS submit_after_shutdown_throws
+PASS wait_all_empty_engine
+
+6 passed, 0 failed
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"unit_ubsan" end time: Dec 01 03:05 Malay Peninsula Standard Time
+"unit_ubsan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/6 Testing: stress_ubsan
+4/6 Test: stress_ubsan
+Command: "C:/my kiro app/build/test_breaker_ubsan.exe"
+Directory: C:/my kiro app/build
+"stress_ubsan" start time: Dec 01 03:05 Malay Peninsula Standard Time
+Output:
+----------------------------------------------------------
+PASS burst_10k_jobs
+PASS concurrent_submit_storm
+PASS exception_flood
+PASS allocation_churn_stress
+PASS shutdown_during_burst
+PASS random_job_durations
+PASS submit_from_inside_job
+
+7 passed, 0 failed
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Passed.
+"stress_ubsan" end time: Dec 01 03:05 Malay Peninsula Standard Time
+"stress_ubsan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/6 Testing: unit_asan
+5/6 Test: unit_asan
+Command: "C:/my kiro app/build/test_engine_asan.exe"
+Directory: C:/my kiro app/build
+"unit_asan" start time: Dec 01 03:05 Malay Peninsula Standard Time
+Output:
+----------------------------------------------------------
+PASS submit_and_result
+PASS many_jobs
+PASS exception_in_job_does_not_crash
+PASS stats_inflight_zero_after_drain
+PASS submit_after_shutdown_throws
+PASS wait_all_empty_engine
+
+6 passed, 0 failed
+<end of output>
+Test time =   0.48 sec
+----------------------------------------------------------
+Test Passed.
+"unit_asan" end time: Dec 01 03:05 Malay Peninsula Standard Time
+"unit_asan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/6 Testing: stress_asan
+6/6 Test: stress_asan
+Command: "C:/my kiro app/build/test_breaker_asan.exe"
+Directory: C:/my kiro app/build
+"stress_asan" start time: Dec 01 03:05 Malay Peninsula Standard Time
+Output:
+----------------------------------------------------------
+PASS burst_10k_jobs
+PASS concurrent_submit_storm
+PASS exception_flood
+PASS allocation_churn_stress
+PASS shutdown_during_burst
+PASS random_job_durations
+PASS submit_from_inside_job
+
+7 passed, 0 failed
+<end of output>
+Test time =   0.25 sec
+----------------------------------------------------------
+Test Passed.
+"stress_asan" end time: Dec 01 03:05 Malay Peninsula Standard Time
+"stress_asan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 01 03:05 Malay Peninsula Standard Time
