@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "name": "C++20 Build & Verify Hook",
+  "description": "Triggers a CMake Release build check whenever C++ source or header files are saved.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "*.cpp",
+      "*.hpp",
+      "*.h",
+      "CMakeLists.txt"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "cmake -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build --config Release"
+  }
+}
